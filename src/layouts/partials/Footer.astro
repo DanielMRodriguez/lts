@@ -1,0 +1,99 @@
+---
+import Logo from "@/components/Logo.astro";
+import Social from "@/components/Social.astro";
+import config from "@/config/config.json";
+import menu from "@/config/menu.json";
+import social from "@/config/social.json";
+import { markdownify } from "@/lib/utils/textConverter";
+const { about, help, ourServices } = menu;
+const { copyright, location, email, phone, footer_description } = config.params;
+---
+
+<footer class="footer bg-[#021937]">
+  <div class="container">
+    <div class="gx-5 row pb-10 pt-[52px]">
+      <!-- Logo and Socials -->
+      <div class="col-12 mt-12 md:col-6 lg:col-3">
+        <div class="mb-6">
+          <Logo />
+        </div>
+        <p class="mb-2 text-light text-2xl font-secondary font-medium">Follow us</p>
+        <Social source={social} className="social-icons mt-4 lg:mt-6" />
+      </div>
+      <!-- About -->
+      <div class="col-12 mt-12 md:col-6 lg:col-2">
+        <h6>About LJTSI</h6>
+        <ul>
+          {
+            about.map((item, i) => (
+              <li class={about.length - 1 === i ? "mb-0" : "mb-4"}>
+                <a class="hover:text-primary hover:underline " href={item.url}>
+                  {item.name}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <!-- Our Services -->
+      <div class="col-12 mt-12 md:col-6 lg:col-2">
+        <h6>Our Services</h6>
+        <ul>
+          {
+            ourServices.map((item, i) => (
+              <li class={ourServices.length - 1 === i ? "mb-0" : "mb-4"}>
+                <a class="hover:text-primary hover:underline " href={item.url}>
+                  {item.name}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <!-- Help --> 
+      <div class="col-12 mt-12 md:col-6 lg:col-2">
+        <h6>Help & Resources</h6>
+        <ul>
+          {
+            help.map((item, i) => (
+              <li class={help.length - 1 === i ? "mb-0" : "mb-4"}>
+                <a class="hover:text-primary hover:underline " href={item.url}>
+                  {item.name}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <!-- Location & Contact -->
+
+      <div class="col-12 mt-12 md:col-6 lg:col-2">
+        <h6>Headquarters</h6>
+        <ul>
+          <li class="mb-2 text-light">{location}</li>
+          <li class="mb-2">
+            <a class="mb-2 hover:text-primary" href={`mailto:${email}`}
+              >{email}</a
+            >
+          </li>
+          <li>
+            <a class="hover:text-primary hover:underline" href={`tel:${phone}`}
+              >{phone}</a
+            >
+          </li>
+        </ul>
+      </div>
+
+
+    </div>
+  </div>
+  <div class="container max-w-[1440px]">
+    <div
+      class="footer-copyright mx-auto border-t border-border pb-4 pt-4 text-center"
+    >
+      <p class="text-light" set:html={markdownify(copyright)} />
+    </div>
+  </div>
+</footer>

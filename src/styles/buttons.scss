@@ -1,0 +1,55 @@
+.btn {
+  @apply inline-block h-[52px] border px-8 py-2 text-sm font-medium leading-[36px] transition-all duration-200;
+}
+
+.btn-primary {
+  min-width: 300px;
+  text-align: center;
+  border-radius: 10px;
+  border: 2px solid #fff;
+  background-color: transparent;
+  font-family: "Lato", sans-serif;
+  font-size: 1.1rem;
+  padding: 6px 50px;
+  color: white;
+  position: relative;
+  transition: padding 0.3s ease;
+  overflow: hidden;
+
+  &::before {
+    content: "→";
+    font-size: 1.5rem;
+    position: absolute;
+    right: -30px;
+    opacity: 1;
+    transition: right 0.3s ease;
+  }
+
+  &:hover {
+    padding-right: 70px;
+
+    &::before {
+      right: 20px;
+    }
+  }
+}
+
+
+.btn-outline-primary {
+  @apply relative rounded-[50px] border-primary bg-transparent text-center capitalize text-dark hover:bg-transparent hover:text-white hover:shadow-[0px_5px_30px_rgba(252,167,111,0.5)] hover:before:opacity-100;
+  &::before {
+    @apply absolute bottom-0 left-0 right-0 top-0 -z-[1] rounded-[inherit] bg-gradient-to-tl opacity-0 transition-[inherit] content-[""];
+  }
+}
+
+.btn-outline-white {
+  @apply rounded-[50px] bg-transparent text-center capitalize text-dark;
+}
+
+.btn-white {
+  @apply min-w-[150px] rounded-[50px] border-white bg-white text-center capitalize text-dark shadow-lg hover:shadow;
+}
+
+.btn-sm {
+  @apply h-[42px] leading-[24px];
+}

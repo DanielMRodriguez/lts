@@ -1,0 +1,68 @@
+---
+const solutions = [
+  {
+    title: "Mexico In & Out",
+    description:
+      "For over two decades, we've provided inbound and outbound transportation between Mexico and the U.S., with the largest secure yard in Laredo, door-to-door service, and simplified invoicing.",
+    link: "/#",
+  },
+  {
+    title: "Canadian Services",
+    description:
+      "We deliver every inbound and outbound shipment to and from Canada with safety, compliance, and operational excellence, supported by the Landstar network.",
+    link: "/#",
+  },
+  {
+    title: "Services & Equipment",
+    description:
+      "Through the Landstar network, we access over 70,000 approved carriers and 10,000 asset-based trucks, including dry vans, flatbeds, stepdecks, reefers, and specialized heavy-haul equipment. We have the capacity and technology to meet your goals.",
+    link: "/#",
+  },
+];
+---
+
+<section class="our-freight-home">
+  <div class="container-fluid py-6">
+    <div class="row">
+      <div class="col-12 md:col-6">
+        <div class="flex gap-4">
+          <div class="w-2/6">
+            <img
+              src="/images/vistas-aereas-de-contenedores-y-vias-ferreas.webp"
+              alt="icon"
+              width="300"
+              class="max-w-full"
+            />
+          </div>
+          <div class="w-4/6">
+            <h4>Our Freight Solutions</h4>
+            <p>
+              Little John Transportation Services delivers specialized freight
+              solutions for HazMat cargo, heavy-haul shipments, and cross-border
+              logistics. Whether you need secure chemical transport, oversized
+              equipment delivery, or seamless U.S.-Mexico-Canada operations, our
+              team ensures your freight arrives safely and on time.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 md:col-6">
+        <div class="ofh_solutions">
+          {
+            solutions.map((solution) => (
+              <div class="ofh_solutions-items">
+                <h3>{solution.title}</h3>
+                <p>{solution.description}</p>
+                <a href={solution.link} class="btn btn-outliner">
+                  {" "}
+                  See more{" "}
+                </a>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

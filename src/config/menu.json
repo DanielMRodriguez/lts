@@ -1,0 +1,144 @@
+{
+  "main": [
+    {
+      "name": "Home",
+      "url": "/"
+    },
+    {
+      "name": "Services",
+      "url": "/services",
+      "hasChildren": true,
+      "children": [
+        {
+          "name": "Cross-Border (Mexico)",
+          "url": "/services/cross-border-mexico"
+        },
+        {
+          "name": "Cross-Border (Canada)", 
+          "url": "/services/cross-border-canada"
+        },
+        {
+          "name": "Truck and Rail Intermodal Services",
+          "url": "/services/truck-and-rail-intermodal"
+        },
+        {
+          "name": "Intermodal Freight Benefits and Coverage",
+          "url": "/services/intermodal-freight-benefits"
+        },
+        {
+          "name": "Truckload (TL)",
+          "url": "/services/truckload"
+        },
+        {
+          "name": "Less-Than-Truckload (LTL)",
+          "url": "/services/less-than-truckload"
+        },
+        {
+          "name": "Intermodal (Rail & Truck + Rail)",
+          "url": "/services/intermodal"
+        },
+        {
+          "name": "Flatbed & Stepdeck",
+          "url": "/services/flatbed-stepdeck"
+        },
+        {
+          "name": "Temperature Controlled",
+          "url": "/services/temperature-controlled"
+        },
+        {
+          "name": "Expedited Shipping (Air & Ground)",
+          "url": "/services/expedited-shipping"
+        },
+        {
+          "name": "Expedited Ground Shipping Services",
+          "url": "/services/expedited-ground"
+        },
+        {
+          "name": "Technology & Live Tracking",
+          "url": "/services/technology-tracking"
+        }
+      ]
+    },
+    {
+      "name": "Industries",
+      "url": "/industries"
+    },
+    {
+      "name": "About us",
+      "url": "/about-us",
+      "hasChildren": true,
+      "children": [
+        {
+          "name": "Gallery",
+          "url": "/gallery"
+        }
+      ]
+    },
+    {
+      "name": "Opportunities",
+      "url": "/opportunities"
+    }
+  ],
+  "about": [
+    {
+      "name": "About Us",
+      "url": "/about-us"
+    },
+    {
+      "name": "Industries We Serve", 
+      "url": "/industries"
+    },
+    {
+      "name": "Opportunities",
+      "url": "/opportunities"
+    },
+    {
+      "name": "Gallery",
+      "url": "/gallery"
+    }
+  ],
+  "help": [
+    {
+      "name": "Contact Us",
+      "url": "/contact-us"
+    },
+    {
+      "name": "Get a Quote",
+      "url": "/get-a-quote"
+    },
+    {
+      "name": "Privacy Policy",
+      "url": "/privacy-policy"
+    },
+    {
+      "name": "Terms of Use",
+      "url": "/terms-of-use"
+    }
+  ],
+  "ourServices": [
+    {
+      "name": "Cross-Border (Mexico & Canada)",
+      "url": "/services/cross-border"
+    },
+    {
+      "name": "Specialized & Heavy Haul",
+      "url": "/services/specialized-heavy-haul"  
+    },
+    {
+      "name": "Intermodal Solutions",
+      "url": "/services/intermodal"
+    },
+    {
+      "name": "Truckload & LTL",
+      "url": "/services/truckload-ltl"
+    },
+    {
+      "name": "Temperature Controlled",
+      "url": "/services/temperature-controlled"
+    },
+    {
+      "name": "Technology & Live Tracking",
+      "url": "/services/technology-tracking"
+    }
+  ]
+}

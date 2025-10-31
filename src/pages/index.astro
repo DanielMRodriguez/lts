@@ -1,0 +1,30 @@
+---
+import Base from "@/layouts/Base.astro";
+import BannerHero from "@/layouts/sections/BannerHero.astro";
+import OurFreightHome from "@/layouts/sections/OurFreightHome.astro";
+import { getEntryBySlug } from "astro:content";
+
+const homepage = await getEntryBySlug("homepage", "index");
+const { banner, key_features, service, testimonial } = homepage.data;
+
+const BannerContent = {
+  title: "<h1> Cross-Border, Heavy Haul &<br> HazMat Freight Experts.</h1>",
+  content:
+    "<p class='mb-4'>Reliable transportation and logistics solutions across the US, Mexico,<br class='hidden md:block'> and Canada powered by the Landstar network and backed by personal service.</p>",
+  cta: {
+    label: "Get a Quote",
+    link: "/contact-us",
+  },
+  image: "/images/LandstarTruckRGB.webp",
+  overlay: "rgba(24, 48, 78, .5)",
+};
+---
+
+<Base
+  title="Little John Transportation Services"
+  meta_title="Little John Transportation Services"
+  description="Little John Transportation Services"
+>
+  <BannerHero BannerContent={BannerContent} />
+  <OurFreightHome />
+</Base>

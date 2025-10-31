@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @import "base";
+}
+
+@layer components {
+  @import "components";
+  @import "navigation";
+  @import "buttons";
+}
+
+@layer utilities {
+  @import "utilities";
+}
+
+
+.container-fluid{
+  margin: 0 auto;
+  max-width: 1402px;
+  padding: 0 20px;
+}
+
+@media (max-width: 768px) {
+  .container-fluid{
+    max-width: 100%;
+  }
+}
