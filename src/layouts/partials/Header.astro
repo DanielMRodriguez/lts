@@ -22,7 +22,9 @@ const { pathname } = Astro.url;
   <nav class="navbar container">
     <!-- logo -->
     <div class="order-0">
-      <Logo />
+     <a href="/">
+      <img src="/images/littlejohnlogoemblemwhite.webp" alt="Little John Transportation Services" width="70"  />
+    </a>
     </div>
     <!-- navbar toggler -->
     <input id="nav-toggle" type="checkbox" class="hidden" />
@@ -110,15 +112,12 @@ const { pathname } = Astro.url;
           </>
         ))
       }
-      <li class="nav-item mt-2 lg:hidden">
-        <a class="btn btn-white btn-sm border-border" href="/signin">
-          Sing Up Now</a
-        >
+
+      <li class="nav-item">
+        <a class="btn btn-outline-white" href="/contact-us">Contact</a>
       </li>
     </ul>
-    <div class="order-1 ml-auto hidden items-center md:order-2 md:ml-0 lg:flex">
-      <a class="btn btn-white btn-sm" href="/signin"> Sing Up Now</a>
-    </div>
+
   </nav>
 </header>
 
@@ -127,7 +126,7 @@ const { pathname } = Astro.url;
     button.addEventListener("click", (e) => {
       const dropdown = e.target.nextElementSibling;
       dropdown.classList.toggle(
-        dropdown.style === "hidden" ? "block" : "hidden"
+        dropdown.style === "hidden" ? "block" : "hidden",
       );
     });
   });
